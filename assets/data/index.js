@@ -3,9 +3,43 @@
 window.SITE = {
   name: "集页",
   description: "一集一页,把值得收藏的内容收成清单",
-  updated: "2026-12-12",
+  updated: "2026-12-13",
 };
 window.COLLECTION_INDEX = [
+  {
+    "id": "topic-e5b5c763",
+    "type": "series",
+    "title": "英语启蒙必备",
+    "slogan": "共收录 1 期,点击分集在当前页播放",
+    "source": {
+      "platform": "bilibili",
+      "name": "爱学习的柒影",
+      "url": "https://space.bilibili.com/3546645132216606/video"
+    },
+    "keyword": "英语启蒙必备",
+    "tags": [
+      "英语",
+      "儿童",
+      "早教",
+      "学前",
+      "少儿英语",
+      "英语学习",
+      "学习视频",
+      "英语启蒙"
+    ],
+    "count": 1,
+    "section": "k12",
+    "platforms": [
+      "bilibili"
+    ],
+    "updated": "2026-12-13",
+    "latest": "2024.03.14",
+    "created": "2026-11-26",
+    "enabled": true,
+    "cover": "https://i0.hdslb.com/bfs/archive/ebcd3c7807fb70574d651216cc4063b7e109c305.jpg",
+    "section_title": "中小学教育",
+    "section_enabled": true
+  },
   {
     "id": "topic-205064a1",
     "type": "series",
@@ -76,40 +110,6 @@ window.COLLECTION_INDEX = [
     "enabled": true,
     "cover": "https://i2.hdslb.com/bfs/archive/8f2bdc05153ec98c215920e0fd419391b26c2809.jpg",
     "section_title": "AI 学习与智能工具",
-    "section_enabled": true
-  },
-  {
-    "id": "topic-e5b5c763",
-    "type": "series",
-    "title": "英语启蒙必备",
-    "slogan": "共收录 1 期,点击分集在当前页播放",
-    "source": {
-      "platform": "bilibili",
-      "name": "爱学习的柒影",
-      "url": "https://space.bilibili.com/3546645132216606/video"
-    },
-    "keyword": "英语启蒙必备",
-    "tags": [
-      "英语",
-      "儿童",
-      "学前",
-      "早教",
-      "学习视频",
-      "英语学习",
-      "少儿英语",
-      "英语启蒙"
-    ],
-    "count": 1,
-    "section": "k12",
-    "platforms": [
-      "bilibili"
-    ],
-    "updated": "2026-12-12",
-    "latest": "2024.03.14",
-    "created": "2026-11-26",
-    "enabled": true,
-    "cover": "https://i0.hdslb.com/bfs/archive/ebcd3c7807fb70574d651216cc4063b7e109c305.jpg",
-    "section_title": "中小学教育",
     "section_enabled": true
   },
   {
