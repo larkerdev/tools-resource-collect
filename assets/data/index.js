@@ -3,7 +3,7 @@
 window.SITE = {
   name: "集页",
   description: "一集一页,把值得收藏的内容收成清单",
-  updated: "2026-12-25",
+  updated: "2026-12-26",
 };
 window.COLLECTION_INDEX = [
   {
@@ -21,10 +21,10 @@ window.COLLECTION_INDEX = [
       "英语",
       "儿童",
       "英语学习",
-      "早教",
-      "学前",
       "少儿英语",
+      "早教",
       "学习视频",
+      "学前",
       "英语启蒙"
     ],
     "count": 1,
@@ -32,7 +32,7 @@ window.COLLECTION_INDEX = [
     "platforms": [
       "bilibili"
     ],
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "latest": "2024.03.14",
     "created": "2026-11-26",
     "enabled": true,
