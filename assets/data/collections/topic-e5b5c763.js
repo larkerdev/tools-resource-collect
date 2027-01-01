@@ -15,8 +15,8 @@ window.COLLECTION_DATA["topic-e5b5c763"] = {
     "英语",
     "少儿英语",
     "学前",
-    "学习视频",
     "早教",
+    "学习视频",
     "英语学习",
     "英语启蒙"
   ],
@@ -30,7 +30,7 @@ window.COLLECTION_DATA["topic-e5b5c763"] = {
       "bv": "BV1kF4m1c7MU",
       "url": "https://www.bilibili.com/video/BV1kF4m1c7MU/",
       "cover": "https://i0.hdslb.com/bfs/archive/ebcd3c7807fb70574d651216cc4063b7e109c305.jpg",
-      "views": "24801",
+      "views": "24823",
       "date": "2024.03.14",
       "ts": 1710394121,
       "author": "爱学习的柒影",
@@ -41,7 +41,7 @@ window.COLLECTION_DATA["topic-e5b5c763"] = {
   "platforms": [
     "bilibili"
   ],
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "latest": "2024.03.14",
   "created": "2026-11-26",
   "enabled": true
